@@ -1,4 +1,8 @@
-# OsunGist Frontend
+# NewsOrbit application blog posting platform
+
+## Preview
+![Blog app preview](public/blog-app.png)
+
 
 This frontend was built as a modern, responsive news and community blogging platform for Osun State. It was achieved with Next.js, React, TypeScript, Tailwind CSS, and a set of modern UI and data tools that make the experience fast, interactive, and easy to maintain.
 
@@ -78,8 +82,3 @@ The UI includes toast notifications, a notification center, and a chat popup exp
 
 3. Open the project in your browser at the local Next.js address.
 
-## Preview
-
-A visual preview of the app is available in the public assets folder:
-
-![Blog app preview](public/blog-app.png)
